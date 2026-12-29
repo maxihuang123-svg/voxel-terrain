@@ -4,9 +4,15 @@ Grow a forest, flood a valley or carve a canyon. Every landscape starts with a n
 
 **[Open the studio](https://maxihuang123-svg.github.io/voxel-terrain/)** · [Download the offline HTML](https://github.com/maxihuang123-svg/voxel-terrain/releases/latest/download/voxel-terrain.html)
 
-[![Alpine lake with snow-covered peaks and a river running through the middle](docs/studio.png)](https://maxihuang123-svg.github.io/voxel-terrain/)
+## Demo
+
+Watch the peaks rise, islands form and 397 trees grow in the snow. The final shot shows [the frozen valley](https://maxihuang123-svg.github.io/voxel-terrain/#land=frost&seed=2701&water=9&relief=29&trees=98) reloaded from the exported GLB file.
+
+https://github.com/user-attachments/assets/14bd5bbf-180f-454a-b3a7-5059b1d00815
 
 ## Make a landscape
+
+[![Alpine lake with snow-covered peaks and a river running through the middle](docs/studio.png)](https://maxihuang123-svg.github.io/voxel-terrain/)
 
 1. Try [Archipelago](https://maxihuang123-svg.github.io/voxel-terrain/#land=islands), [Red canyon](https://maxihuang123-svg.github.io/voxel-terrain/#land=canyon) or [Frozen valley](https://maxihuang123-svg.github.io/voxel-terrain/#land=frost).
 2. Enter a seed from 0 to 999999 or roll the die. Change sea level, mountain height and tree density. **Restore preset** returns to the original settings.
